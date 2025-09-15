@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Kalkulator Sederhana</title>
+    <link rel="stylesheet" href="calculatorhw.css">
+</head>
+<body>
+     <!-- HEADER -->
+     <div class="header"> 
+        <header>
+            <h1 style="color: rgb(255, 245, 232);"> 
+                <a href="https://www.instagram.com/abcdebyy/#">
+                    <img src="Debyheader.png" width="15%">
+                </a>
+            </h1> 
+        </header>
+     </div>
+     <!-- HEADER END -->
+
+    <form name="Kalkulator">
+        <fieldset>
+        <legend><b>Calculator</b></legend>
+        <table>
+            <tr>
+                <td>Input bilangan 1</td>
+                <td><input type="number" name="angka1" size="30"></td>
+            </tr>
+            <tr>
+                <td>Input bilangan 2</td>
+                <td><input type="number" name="angka2" size="30"></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <button type="button" onclick="proses('+')">+</button>
+                    <button type="button" onclick="proses('-')">-</button>
+                    <button type="button" onclick="proses('*')">×</button>
+                    <button type="button" onclick="proses('/')">÷</button>
+                </td>
+            </tr> 
+            <tr>
+                <td>Output</td>
+                <td><input type="text" name="output" size="30" readonly></td>
+            </tr>
+        </table>
+    </form>
+
+    <script>
+        function proses(operator) {
+            let bil1 = parseFloat(document.Kalkulator.angka1.value);
+            let bil2 = parseFloat(document.Kalkulator.angka2.value);
+            let hasil;
+
+            if (isNaN(bil1) || isNaN(bil2)) {
+                hasil = "Masukkan angka!";
+            } else {
+                switch (operator) {
+                    case '+':
+                        hasil = bil1 + bil2;
+                        break;
+                    case '-':
+                        hasil = bil1 - bil2;
+                        break;
+                    case '*':
+                        hasil = bil1 * bil2;
+                        break;
+                    case '/':
+                        hasil = bil2 === 0 ? "Error: ÷0" : bil1 / bil2;
+                        break;
+                }
+            }
+
+            document.Kalkulator.output.value = hasil;
+        }
+    </script>
+</body>
+</html>

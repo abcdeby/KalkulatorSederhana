@@ -1,0 +1,51 @@
+
+.header {
+    box-shadow: 0 4px 8px rgba(132, 127, 89, 0.305);
+    background-color: #f1f1fe;
+    padding: 0px;
+    margin: 0px;
+    width: 100%;
+    length: 10px;
+    text-align: left;
+    border-radius: 15px 15px 15px 15px;
+}
+
+button {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    margin: 2px;
+    border-radius: 5px;
+    border: none;
+    background-color: #ffd556;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0, 145, 255, 0.2);
+}
+
+legend {
+    font-size: x-large;
+    font-weight: bold;
+    text-align: center;
+    color: #433d2e;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #ffe6a7;
+    box-shadow: box-shadow: 0 0 5px rgba(0, 145, 255, 0.2);
+    border-radius: 2px;
+    
+
+}
+
+fieldset {
+    font-family: sans-serif;
+    font-size: large;
+    font-style: italic;
+    text-align: center;
+    width: 400px;
+    height: auto;
+    margin: auto;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(107, 135, 157, 0.759);
+    background-color: #f1f1fe;
+}
